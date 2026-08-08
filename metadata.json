@@ -1,0 +1,6 @@
+{
+  "name": "Entregas em Tempo Real",
+  "description": "Aplicativo para controle de entregas por motorista a partir de dados colados de planilha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
